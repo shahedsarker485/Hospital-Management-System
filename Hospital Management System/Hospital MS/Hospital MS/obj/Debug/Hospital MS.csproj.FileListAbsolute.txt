@@ -1,0 +1,43 @@
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\obj\Debug\Hospital MS.csproj.AssemblyReference.cache
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Login.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Properties.Resources.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\obj\Debug\Hospital MS.csproj.GenerateResource.cache
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\obj\Debug\Hospital MS.csproj.CoreCompileInputs.cache
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\bin\Debug\Hospital MS.exe.config
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\bin\Debug\Hospital MS.exe
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\bin\Debug\Hospital MS.pdb
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\obj\Debug\Hospital MS.exe
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\obj\Debug\Hospital MS.pdb
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Home.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Doctor.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Patient.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Codes\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Diagnosis.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\bin\Debug\Hospital MS.exe.config
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\bin\Debug\Hospital MS.exe
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\bin\Debug\Hospital MS.pdb
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital MS.csproj.AssemblyReference.cache
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Diagnosis.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Doctor.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Home.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Login.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Patient.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Properties.Resources.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital MS.csproj.GenerateResource.cache
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital MS.csproj.CoreCompileInputs.cache
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital MS.exe
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\HMS2\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital MS.pdb
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\bin\Debug\Hospital MS.exe.config
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\bin\Debug\Hospital MS.exe
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\bin\Debug\Hospital MS.pdb
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital MS.csproj.AssemblyReference.cache
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Diagnosis.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Doctor.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Home.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Login.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Patient.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Properties.Resources.resources
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital MS.csproj.GenerateResource.cache
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital MS.csproj.CoreCompileInputs.cache
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital MS.exe
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital MS.pdb
+C:\Users\acer\OneDrive - American International University-Bangladesh\Desktop\C#\Hospital Management System\HMS\Hospital MS\Hospital MS\obj\Debug\Hospital_MS.Signup.resources
